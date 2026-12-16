@@ -3,7 +3,6 @@ currently reworking my main github sooo uhhy
 dni if ur transphobic/homophobic or racist or sexist or ableist or maga ok most other people are cool just like dont be a bigot ❤️
 
 I have a few fictotypes and it will say in the name of the pony if they are 
-
 doubles and yumes can int just dont be weird about it ok
 
 bye
